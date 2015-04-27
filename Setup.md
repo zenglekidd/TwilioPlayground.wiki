@@ -9,3 +9,6 @@ Or Notes: (Cyberduck)
 ## SSH to EC2 server (Terminal)
 * `chmod 400 ~/path to key`
 * `ssh -i my-key-pair.pem ec2-user@ec2-198-51-100-1.compute-1.amazonaws.com`
+
+## LAMP Server on Amazon Linux
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
